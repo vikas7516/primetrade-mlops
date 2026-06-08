@@ -1,0 +1,63 @@
+2026-06-08 21:57:53 | INFO | === Job started ===
+2026-06-08 21:57:53 | INFO | Config loaded — seed=42, window=5, version=v1
+2026-06-08 21:57:53 | INFO | Random seed set to 42
+2026-06-08 21:57:53 | ERROR | Pipeline failed: Input file not found: data.csv
+Traceback (most recent call last):
+  File "/home/vikas/Desktop/Primetrade_project/run.py", line 141, in main
+    df = load_dataset(args.input, logger)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vikas/Desktop/Primetrade_project/run.py", line 60, in load_dataset
+    raise FileNotFoundError(f"Input file not found: {input_path}")
+FileNotFoundError: Input file not found: data.csv
+2026-06-08 21:57:53 | INFO | Metrics written to metrics.json
+2026-06-08 21:58:48 | INFO | === Job started ===
+2026-06-08 21:58:48 | INFO | Config loaded — seed=42, window=5, version=v1
+2026-06-08 21:58:48 | INFO | Random seed set to 42
+2026-06-08 21:58:48 | ERROR | Pipeline failed: Required column 'close' not found. Columns present: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+Traceback (most recent call last):
+  File "/home/vikas/Desktop/Primetrade_project/run.py", line 141, in main
+    df = load_dataset(args.input, logger)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vikas/Desktop/Primetrade_project/run.py", line 74, in load_dataset
+    raise ValueError(f"Required column 'close' not found. Columns present: {list(df.columns)}")
+ValueError: Required column 'close' not found. Columns present: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-06-08 21:58:48 | INFO | Metrics written to metrics.json
+2026-06-08 22:00:16 | INFO | === Job started ===
+2026-06-08 22:00:16 | INFO | Config loaded — seed=42, window=5, version=v1
+2026-06-08 22:00:16 | INFO | Random seed set to 42
+2026-06-08 22:00:16 | ERROR | Pipeline failed: Required column 'close' not found. Columns present: ['timestamp,open,high,low,close,volume_btc,volume_usd', 'unnamed: 1']
+Traceback (most recent call last):
+  File "/home/vikas/Desktop/Primetrade_project/run.py", line 141, in main
+    df = load_dataset(args.input, logger)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vikas/Desktop/Primetrade_project/run.py", line 74, in load_dataset
+    raise ValueError(f"Required column 'close' not found. Columns present: {list(df.columns)}")
+ValueError: Required column 'close' not found. Columns present: ['timestamp,open,high,low,close,volume_btc,volume_usd', 'unnamed: 1']
+2026-06-08 22:00:16 | INFO | Metrics written to metrics.json
+2026-06-08 22:01:27 | INFO | === Job started ===
+2026-06-08 22:01:27 | INFO | Config loaded — seed=42, window=5, version=v1
+2026-06-08 22:01:27 | INFO | Random seed set to 42
+2026-06-08 22:01:27 | INFO | Dataset loaded — 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd"']
+2026-06-08 22:01:27 | INFO | Computing rolling mean with window=5
+2026-06-08 22:01:27 | INFO | Signal generation complete — 9996 rows with valid signals, 4 warm-up rows skipped
+2026-06-08 22:01:27 | INFO | Metrics — rows_processed=9996, signal_rate=0.4991, latency_ms=49
+2026-06-08 22:01:27 | INFO | Metrics written to metrics.json
+2026-06-08 22:01:27 | INFO | === Job finished — status: success ===
+2026-06-08 22:02:51 | INFO | === Job started ===
+2026-06-08 22:02:51 | INFO | Config loaded — seed=42, window=5, version=v1
+2026-06-08 22:02:51 | INFO | Random seed set to 42
+2026-06-08 22:02:51 | INFO | Dataset loaded — 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd"']
+2026-06-08 22:02:51 | INFO | Computing rolling mean with window=5
+2026-06-08 22:02:51 | INFO | Signal generation complete — 9996 rows with valid signals, 4 warm-up rows skipped
+2026-06-08 22:02:51 | INFO | Metrics — rows_processed=9996, signal_rate=0.4991, latency_ms=45
+2026-06-08 22:02:51 | INFO | Metrics written to metrics.json
+2026-06-08 22:02:51 | INFO | === Job finished — status: success ===
+2026-06-08 22:43:14 | INFO | === Job started ===
+2026-06-08 22:43:14 | INFO | Config loaded — seed=42, window=5, version=v1
+2026-06-08 22:43:14 | INFO | Random seed set to 42
+2026-06-08 22:43:15 | INFO | Dataset loaded — 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd"']
+2026-06-08 22:43:15 | INFO | Computing rolling mean with window=5
+2026-06-08 22:43:15 | INFO | Signal generation complete — 9996 rows with valid signals, 4 warm-up rows skipped
+2026-06-08 22:43:15 | INFO | Metrics — rows_processed=9996, signal_rate=0.4991, latency_ms=44
+2026-06-08 22:43:15 | INFO | Metrics written to metrics.json
+2026-06-08 22:43:15 | INFO | === Job finished — status: success ===
